@@ -1,0 +1,78 @@
+[
+  {
+    "workno": "BJ01008327",
+    "work_name": "サンプル漫画作品",
+    "work_name_masked": "サンプル漫画作品",
+    "product_name": "サンプル漫画作品",
+    "product_id": "BJ01008327",
+    "site_id": "books",
+    "work_type": "MNG",
+    "work_type_string": "マンガ",
+    "file_type_string": "JPEG",
+    "age_category": 3,
+    "age_category_string": "adult",
+    "regist_date": "2023-01-01 00:00:00",
+    "maker_id": "BG01239",
+    "maker_name": "サンプル出版社",
+    "circle_id": null,
+    "brand_id": null,
+    "label_id": "LBL00438",
+    "label_name": "サンプルレーベル",
+    "series_id": null,
+    "series_name": null,
+    "title_name": null,
+    "title_id": null,
+    "intro_s": "サンプル漫画の短い紹介文です。",
+    "intro": null,
+    "genres": [
+      {
+        "name": "全年齢向け以外のサンプル",
+        "id": 65,
+        "search_val": "065",
+        "name_base": "サンプル"
+      }
+    ],
+    "creaters": [],
+    "authors": [
+      {
+        "author_id": "AJ016003",
+        "sort_id": "1",
+        "author_role_id": "0",
+        "author_name_kana": "サンプル著者カナ",
+        "other": null,
+        "url": "",
+        "author_name": "サンプル著者",
+        "author_role_name": "全て",
+        "author_role_omission_name": ""
+      }
+    ],
+    "language_editions": [],
+    "translation_info": {
+      "is_translation_agree": false,
+      "is_volunteer": false,
+      "is_original": true,
+      "is_parent": false,
+      "is_child": false,
+      "original_workno": null,
+      "parent_workno": null,
+      "child_worknos": [],
+      "lang": null
+    },
+    "image_main": {
+      "workno": "BJ01008327",
+      "type": "image_main",
+      "file_name": "BJ01008327_img_main.jpg",
+      "width": "317",
+      "height": "450",
+      "url": "//img.dlsite.jp/modpub/images2/work/books/BJ011000/BJ01008327_img_main.jpg"
+    },
+    "image_samples": [],
+    "price": 550,
+    "official_price": 550,
+    "on_sale": 1,
+    "page_number": "195",
+    "rate_average_star": null,
+    "rate_count_detail": {},
+    "product_dir": "BJ011000"
+  }
+]

@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# sandbox-local Go caches (see Makefile)
+/.gocache/
+
+# build output
+/dlma-api
+/bin/
+
+# persisted genre table (rebuildable with -genres-refresh)
+/config/

@@ -1,0 +1,61 @@
+[
+  {
+    "workno": "RJ01723457",
+    "work_name": "翻译版示例作品",
+    "work_name_masked": "翻译版示例作品",
+    "product_name": "翻译版示例作品",
+    "product_id": "RJ01723457",
+    "site_id": "maniax",
+    "work_type": "SOU",
+    "work_type_string": "ボイス・ASMR",
+    "file_type_string": "WAV",
+    "age_category": 3,
+    "age_category_string": "adult",
+    "regist_date": "2026-01-10 00:00:00",
+    "maker_id": "RG00000001",
+    "maker_name": "サンプルサークル",
+    "circle_id": "RG00000001",
+    "series_id": null,
+    "series_name": null,
+    "title_name": null,
+    "title_id": null,
+    "intro_s": "翻译版示例作品的短介绍。",
+    "intro": null,
+    "genres": [{ "name": "ささやき", "id": 503, "search_val": "503", "name_base": "ささやき" }],
+    "creaters": {
+      "voice_by": [{ "id": "1", "name": "サンプル声優A", "classification": "voice_by", "sub_classification": null }]
+    },
+    "language_editions": [
+      { "workno": "RJ01677732", "edition_id": 55642, "edition_type": "language", "display_order": 1, "label": "日本語", "lang": "JPN" },
+      { "workno": "RJ01723457", "edition_id": 55642, "edition_type": "language", "display_order": 5, "label": "繁體中文", "lang": "CHI_HANT" }
+    ],
+    "translation_info": {
+      "is_translation_agree": true,
+      "is_volunteer": false,
+      "is_original": false,
+      "is_parent": false,
+      "is_child": true,
+      "is_translation_bonus_child": false,
+      "original_workno": "RJ01677732",
+      "parent_workno": "RJ01722730",
+      "child_worknos": [],
+      "lang": "CHI_HANT"
+    },
+    "image_main": {
+      "workno": "RJ01723457",
+      "type": "image_main",
+      "file_name": "RJ01723457_img_main.jpg",
+      "width": "560",
+      "height": "420",
+      "url": "//img.dlsite.jp/modpub/images2/work/doujin/RJ01724000/RJ01723457_img_main.jpg"
+    },
+    "image_samples": [],
+    "price": 990,
+    "official_price": 990,
+    "on_sale": 1,
+    "page_number": null,
+    "rate_average_star": null,
+    "rate_count_detail": {},
+    "product_dir": "RJ01724000"
+  }
+]

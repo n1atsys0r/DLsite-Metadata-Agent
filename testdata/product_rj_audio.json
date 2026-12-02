@@ -1,0 +1,84 @@
+[
+  {
+    "workno": "RJ01203791",
+    "work_name": "サンプル音声作品 第一巻",
+    "work_name_masked": "サンプル音声作品 第一巻",
+    "product_name": "サンプル音声作品 第一巻",
+    "product_id": "RJ01203791",
+    "site_id": "maniax",
+    "work_type": "SOU",
+    "work_type_string": "ボイス・ASMR",
+    "file_type_string": "WAV",
+    "age_category": 3,
+    "age_category_string": "adult",
+    "regist_date": "2024-06-13 00:00:00",
+    "update_date": "2024-09-22 11:41:46",
+    "maker_id": "RG59891",
+    "maker_name": "サンプルサークル",
+    "circle_id": "RG59891",
+    "brand_id": null,
+    "label_id": null,
+    "label_name": null,
+    "series_id": "SRI0000040482",
+    "series_name": "サンプルシリーズ",
+    "title_name": "サンプルシリーズ",
+    "title_id": "SRI0000040482",
+    "intro_s": "サンプル作品の短い紹介文です。",
+    "intro": null,
+    "genres": [
+      { "name": "ささやき", "id": 503, "search_val": "503", "name_base": "ささやき" },
+      { "name": "安眠", "id": 504, "search_val": "504", "name_base": "安眠" }
+    ],
+    "creaters": {
+      "voice_by": [
+        { "id": "17402", "name": "サンプル声優A", "classification": "voice_by", "sub_classification": null }
+      ],
+      "illust_by": [
+        { "id": "20402", "name": "サンプル絵師B", "classification": "illust_by", "sub_classification": null }
+      ]
+    },
+    "language_editions": [
+      { "workno": "RJ01203791", "edition_id": 24236, "edition_type": "language", "display_order": 1, "label": "日本語", "lang": "JPN" },
+      { "workno": "RJ01211923", "edition_id": 24236, "edition_type": "language", "display_order": 5, "label": "簡体中文", "lang": "CHI_HANS" }
+    ],
+    "translation_info": {
+      "is_translation_agree": true,
+      "is_volunteer": false,
+      "is_original": true,
+      "is_parent": false,
+      "is_child": false,
+      "is_translation_bonus_child": false,
+      "original_workno": null,
+      "parent_workno": null,
+      "child_worknos": [],
+      "lang": null
+    },
+    "image_main": {
+      "workno": "RJ01203791",
+      "type": "image_main",
+      "file_name": "RJ01203791_img_main.jpg",
+      "file_size": "180723",
+      "width": "560",
+      "height": "420",
+      "relative_url": "modpub/images2/work/doujin/RJ01204000/RJ01203791_img_main.jpg",
+      "url": "//img.dlsite.jp/modpub/images2/work/doujin/RJ01204000/RJ01203791_img_main.jpg"
+    },
+    "image_samples": [
+      {
+        "workno": "RJ01203791",
+        "type": "image_sample",
+        "file_name": "RJ01203791_img_smp1.jpg",
+        "width": "2000",
+        "height": "1500",
+        "url": "//img.dlsite.jp/modpub/images2/work/doujin/RJ01204000/RJ01203791_img_smp1.jpg"
+      }
+    ],
+    "price": 154,
+    "official_price": 1540,
+    "on_sale": 1,
+    "page_number": null,
+    "rate_average_star": 45,
+    "rate_count_detail": { "5": 10, "4": 3, "3": 1, "2": 0, "1": 0 },
+    "product_dir": "RJ01204000"
+  }
+]

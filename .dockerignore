@@ -1,0 +1,16 @@
+# Build output
+/bin/
+/dlma-api
+
+# Sandbox-local Go caches (see Makefile); the image has its own
+/.gocache/
+
+# Persisted, rebuildable state — never bake it into an image
+/config/
+
+# Local tooling and VCS noise
+.git/
+.github/
+.DS_Store
+*.md
+!README.md
